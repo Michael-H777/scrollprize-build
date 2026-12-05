@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large scientific / imaging data & model artifacts
+data/*
+!data/.gitkeep
+*.tif
+*.tiff
+*.zarr/
+*.nrrd
+*.nii
+*.nii.gz
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.obj
+*.ply
+*.stl
+*.vtk
+*.vtp
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Experiment logs & outputs
+outputs/
+logs/
+wandb/
+mlruns/
+
+# Environment & secrets
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
